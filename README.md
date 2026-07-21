@@ -26,7 +26,7 @@ Atuo full-stack em um sistema real, com stack que vai do legado consolidado ao m
 - **Desktop & fiscal em Delphi** — Object Pascal, VCL, FireDAC, integrações fiscais (NF-e, NFC-e, CT-e, MDF-e, SPED).
 - **Front-end** — TypeScript, Electron e componentes web.
 - **Banco de dados** — PostgreSQL: modelagem, performance, diagnóstico, migração e capacity planning.
-- **Arquitetura** — multitenancy, frameworks internos de UI/CRUD, integração entre serviços e mensageria; mapeamento honesto de dívidas técnicas.
+- **Arquitetura** — multitenancy, frameworks internos de UI/CRUD, integração entre serviços e mensageria; mapeamento de dívidas técnicas.
 - **Domínio de ERP** — fiscal, financeiro, contábil, estoque/WMS, PDV/TEF, CRM e licenciamento.
 
 <p>
