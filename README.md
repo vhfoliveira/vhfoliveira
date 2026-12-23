@@ -1,80 +1,31 @@
-<!--
-  README de perfil do GitHub (username/username).
-  Preencha os links marcados com «...» antes de publicar:
-  LinkedIn, e-mail e repositórios em destaque.
--->
-
-<h1 align="center">Victor Oliveira</h1>
-<p align="center">
-  <b>Cursando Engenharia de Software · Tech Lead · Sócio da Udisoft</b><br>
-  Construo, lidero e opero software de ponta a ponta — do código à estratégia.
-</p>
-
----
-
-### 👋 Sobre mim
-
-Sou estudante de engenharia de software e lidero a reconstrução de um **ERP em produção** como SaaS. Trabalho do **backend ao banco de dados**, da **arquitetura à infraestrutura**, e da **operação técnica à direção do negócio**. Gosto de soluções simples que resolvem problemas reais, de documentação que se sustenta e de times pequenos e produtivos.
-
----
-
-### 🛠️ Capacidade técnica
-
-Atuo full-stack em um sistema real, com stack que vai do legado consolidado ao moderno:
-
-- **Backend Java** — Java, WildFly/JBoss, JPA (EclipseLink/Hibernate), Vaadin, Spring Boot, JAX-RS.
-- **Desktop & fiscal em Delphi** — Object Pascal, VCL, FireDAC, integrações fiscais (NF-e, NFC-e, CT-e, MDF-e, SPED).
-- **Front-end** — TypeScript, Electron e componentes web.
-- **Banco de dados** — PostgreSQL: modelagem, performance, diagnóstico, migração e capacity planning.
-- **Arquitetura** — multitenancy, frameworks internos de UI/CRUD, integração entre serviços e mensageria; mapeamento de dívidas técnicas.
-- **Domínio de ERP** — fiscal, financeiro, contábil, estoque/WMS, PDV/TEF, CRM e licenciamento.
-
 <p>
-  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Delphi-EE1F35?style=flat&logo=delphi&logoColor=white" alt="Delphi">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white" alt="Electron">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
+  <img src="./assets/capa.svg" width="100%" alt="Victor Oliveira — Tech Lead e sócio da Udisoft">
 </p>
 
----
+Estudo **Engenharia de Software** e trabalho com **ERP**. Na implantação, acompanho como o cliente vende, fatura e recebe. No desenvolvimento, traduzo essas rotinas em código.
 
-### 📊 Capacidade administrativa
+### <img src="./assets/desenvolvimento.svg" width="28" height="28" align="absmiddle" alt=""> Desenvolvimento
 
-Não paro na engenharia — toco a empresa:
+Crio telas com Vaadin e desenvolvo APIs REST em Java. Em Delphi, mantenho aplicações desktop e integrações fiscais para emissão de NF-e, NFC-e, CT-e e MDF-e.
 
-- **Gestão financeira** — leitura gerencial de resultado, fluxo de caixa, política de risco e capacidade de investimento.
-- **Estratégia** — crescimento sustentável, foco de mercado e decisões registradas e rastreáveis.
-- **Mercado & produto** — perfil de cliente ideal (ICP), posicionamento e priorização de roadmap.
-- **Operação** — organização por setores (desenvolvimento, suporte, implantação, comercial) com trilhas de maturidade.
+`Java` `Spring Boot` `Vaadin` `Delphi` `TypeScript` `Electron`
 
----
+### <img src="./assets/dados.svg" width="28" height="28" align="absmiddle" alt=""> Dados e arquitetura
 
-### 🧭 Governança
+Modelo bancos de dados, investigo consultas lentas e preparo migrações em PostgreSQL. Em aplicações SaaS, cuido do isolamento dos dados de cada empresa.
 
-- Trato **documentação como ativo vivo**: taxonomia, convenções, versionamento e regras de evolução.
-- Construí uma **base de conhecimento otimizada para uso por IA**, com mapas semânticos e índices.
-- **Registro de decisões** (ADRs) e separação clara entre o que é planejado e o que já está em operação.
-- Cuidado com **segurança e confidencialidade**: sanitização de dados sensíveis e gestão de acesso.
+`PostgreSQL` `SQL` `JPA` `Flyway` `Docker` `Linux`
 
----
+### <img src="./assets/automacao.svg" width="28" height="28" align="absmiddle" alt=""> Automação e IA
 
-### 🤝 Liderança
+Uso Python para automatizar relatórios com dados de plataformas de anúncios e CRM. Integro assistentes de IA ao ERP e restrinjo as consultas aos dados que cada usuário pode acessar.
 
-- Lidero a **reconstrução do ERP como SaaS**, definindo arquitetura e prioridades.
-- Coordeno um **time enxuto**, com foco em ritmo saudável e entrega contínua.
-- Alinho **tecnologia e negócio**: as decisões técnicas servem à estratégia e ao caixa da empresa.
-- Mentoria e padronização de práticas de desenvolvimento.
+`Python` `MCP` `GitHub Actions`
+
+### <img src="./assets/lideranca.svg" width="28" height="28" align="absmiddle" alt=""> Liderança técnica
+
+Oriento a equipe, defino padrões de desenvolvimento e registro decisões de arquitetura. Como sócio da Udisoft, participo da gestão financeira e ajudo a definir o que entra nas próximas versões do ERP.
 
 ---
 
-### 📫 Contato
-
-- 💼 whatsapp: (69) 9 8476-0855
-- ✉️ E-mail: engsoft.victor@gmail.com
-- 🏢 Udisoft — ERP e serviços de tecnologia
-
-<sub>⚙️ Sempre construindo. Foco em simplicidade, confiabilidade e impacto real.</sub>
+**E-mail** &nbsp; [engsoft.victor@gmail.com](mailto:engsoft.victor@gmail.com) &emsp; **WhatsApp**&nbsp;&nbsp;(69)&nbsp;9&nbsp;8476-0855
