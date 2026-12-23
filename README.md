@@ -1,30 +1,22 @@
 <p>
-  <img src="./assets/capa.svg" width="100%" alt="Victor Oliveira — Tech Lead e sócio da Udisoft">
+  <img src="./assets/capa.svg" width="100%" alt="Victor Oliveira (@vhfoliveira)">
 </p>
 
-Estudo **Engenharia de Software** e trabalho com **ERP**. Na implantação, acompanho como o cliente vende, fatura e recebe. No desenvolvimento, traduzo essas rotinas em código.
+Desenvolvo e implanto o ERP da **Udisoft** e curso **Engenharia de Software**.
 
-### <img src="./assets/desenvolvimento.svg" width="28" height="28" align="absmiddle" alt=""> Desenvolvimento
+Além de programar, oriento a equipe e ajudo a definir as prioridades de cada versão. Cuido da integração entre os serviços do ERP e da separação dos dados de cada empresa.
 
-Crio telas com Vaadin e desenvolvo APIs REST em Java. Em Delphi, mantenho aplicações desktop e integrações fiscais para emissão de NF-e, NFC-e, CT-e e MDF-e.
+### <img src="./assets/desenvolvimento.svg" width="24" height="24" align="absmiddle" alt=""> Desenvolvimento
 
-`Java` `Spring Boot` `Vaadin` `Delphi` `TypeScript` `Electron`
+Crio APIs em Java e telas com Vaadin. Em Delphi, mantenho aplicações desktop e integrações para emissão de documentos fiscais.
 
-### <img src="./assets/dados.svg" width="28" height="28" align="absmiddle" alt=""> Dados e arquitetura
+### <img src="./assets/dados.svg" width="24" height="24" align="absmiddle" alt=""> Banco de dados
 
-Modelo bancos de dados, investigo consultas lentas e preparo migrações em PostgreSQL. Em aplicações SaaS, cuido do isolamento dos dados de cada empresa.
+No PostgreSQL, modelo tabelas, investigo consultas lentas e preparo migrações.
 
-`PostgreSQL` `SQL` `JPA` `Flyway` `Docker` `Linux`
+### <img src="./assets/automacao.svg" width="24" height="24" align="absmiddle" alt=""> Automação e IA
 
-### <img src="./assets/automacao.svg" width="28" height="28" align="absmiddle" alt=""> Automação e IA
-
-Uso Python para automatizar relatórios com dados de plataformas de anúncios e CRM. Integro assistentes de IA ao ERP e restrinjo as consultas aos dados que cada usuário pode acessar.
-
-`Python` `MCP` `GitHub Actions`
-
-### <img src="./assets/lideranca.svg" width="28" height="28" align="absmiddle" alt=""> Liderança técnica
-
-Oriento a equipe, defino padrões de desenvolvimento e registro decisões de arquitetura. Como sócio da Udisoft, participo da gestão financeira e ajudo a definir o que entra nas próximas versões do ERP.
+Uso Python para automatizar relatórios. Também integro assistentes de IA ao ERP, respeitando as permissões de cada usuário.
 
 ---
 
